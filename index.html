@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Учебное портфолио начинающего frontend-разработчика: семантическая верстка, адаптивные сетки, доступность и примеры учебных работ.">
+  <title>Диана Сучкова - Учебное портфолио frontend-разработчика</title>
+  <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">Перейти к основному содержимому</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="#top">Диана Сучкова</a>
+
+      <nav class="site-nav" aria-label="Основная навигация">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="#about">Об авторе</a></li>
+          <li><a class="site-nav__link" href="#skills">Навыки</a></li>
+          <li><a class="site-nav__link" href="#projects">Проекты</a></li>
+          <li><a class="site-nav__link" href="#contacts">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__inner">
+        <p class="hero__role">Начинающий frontend-разработчик (HTML и CSS)</p>
+        <h1 id="hero-title" class="hero__title">Создаю понятные и адаптивные интерфейсы с опорой на семантику и доступность</h1>
+        <p class="hero__lead">
+          Учебный профиль студента: верстаю страницы под разные экраны, проверяю навигацию с клавиатуры и слежу за читаемостью без лишних зависимостей.
+        </p>
+        <div class="hero__actions">
+          <a class="button" href="#projects">Смотреть проекты</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section" aria-labelledby="about-title">
+      <div class="container about__grid">
+        <div class="about__content">
+          <h2 id="about-title" class="section__title">Об авторе</h2>
+          <p>
+            Изучаю веб-разработку и уделяю внимание структуре документа, контрастности текста, предсказуемому поведению при увеличении масштаба и отсутствию горизонтального скролла на мобильных экранах.
+          </p>
+          <p>
+            В учебных задачах тренируюсь разбивать интерфейс на логичные блоки, использовать Flexbox и CSS Grid по назначению и проверять результат в опубликованной версии.
+          </p>
+        </div>
+
+        <figure class="about__media">
+          <img
+            src="./assets/img/avatar.jpg"
+            alt="Схематичный портрет разработчика за ноутбуком в минималистичном стиле"
+            width="400"
+            height="300"
+          >
+        </figure>
+      </div>
+    </section>
+
+    <section id="skills" class="section section--muted" aria-labelledby="skills-title">
+        <div class="container">
+          <h2 id="skills-title" class="section__title">Навыки</h2>
+  
+          <div class="skills__groups">
+            <div class="skill-group">
+              <h3 class="skill-group__title">Разметка и доступность</h3>
+              <ul class="skill-group__list">
+                <li>Семантический HTML5 и иерархия заголовков</li>
+                <li>Навигация с клавиатуры и видимый фокус</li>
+                <li>Корректные альтернативные тексты для изображений</li>
+              </ul>
+            </div>
+  
+            <div class="skill-group">
+              <h3 class="skill-group__title">Стили и адаптивность</h3>
+              <ul class="skill-group__list">
+                <li>CSS custom properties и каскад без переусложнения</li>
+                <li>Раскладки на Flexbox и CSS Grid</li>
+                <li>Адаптация под ширины 360, 768 и 1280 px</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    <section id="projects" class="section" aria-labelledby="projects-title">
+        <div class="container">
+          <h2 id="projects-title" class="section__title">Проекты</h2>
+  
+          <div class="projects-grid">
+            <article class="project-card">
+              <img
+                class="project-card__image"
+                src="./assets/img/conference.jpg"
+                alt="Превью учебного проекта IT-конференции с блоками программы и разделами"
+                width="600"
+                height="360"
+              >
+              <div class="project-card__body">
+                <h3 class="project-card__title">Сайт IT-конференции</h3>
+                <p class="project-card__desc">
+                  Учебный веб-проект страницы мероприятия со структурой разделов и адаптивной версткой под разные экраны.
+                </p>
+                <p class="project-card__stack"><strong>Технологии:</strong> HTML5, CSS3, адаптивная вёрстка</p>
+                <p class="project-card__links">
+                  <a class="text-link" href="https://dianakurt.github.io/It-conf-project/" target="_blank" rel="noopener noreferrer">
+                    Открыть демонстрацию
+                  </a>
+                </p>
+              </div>
+            </article>
+  
+            <article class="project-card">
+              <img
+                class="project-card__image"
+                src="./assets/img/weather.jpg"
+                alt="Превью учебного веб-приложения погоды с карточками показателей и поиском"
+                width="600"
+                height="360"
+              >
+              <div class="project-card__body">
+                <h3 class="project-card__title">Приложение погоды с адаптивной сеткой карточек</h3>
+                <p class="project-card__desc">
+                  Учебный проект отображения погодных данных и карточек с сохранением читаемости при переносе текста.
+                </p>
+                <p class="project-card__stack"><strong>Технологии:</strong> HTML5, CSS3, веб-интерфейс</p>
+                <p class="project-card__links">
+                  <a class="text-link" href="https://dianakurt.github.io/Weather/" target="_blank" rel="noopener noreferrer">
+                    Открыть демонстрацию
+                  </a>
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+    <section id="contacts" class="section section--muted" aria-labelledby="contacts-title">
+      <div class="container">
+        <h2 id="contacts-title" class="section__title">Контакты</h2>
+        <ul class="contacts__list">
+          <li>
+            Электронная почта:
+            <a class="text-link" href="mailto:dialeejee18@gmail.com">dialeejee18@gmail.com</a>
+          </li>
+          <li>
+            Профиль GitHub:
+            <a class="text-link" href="https://github.com/DianaKurt" target="_blank" rel="noopener noreferrer">github.com/DianaKurt</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p class="site-footer__brand">Диана Сучкова · Учебное портфолио</p>
+      <a class="text-link" href="#top">К началу страницы</a>
+    </div>
+  </footer>
+</body>
+</html>
